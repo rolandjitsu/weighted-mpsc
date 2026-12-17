@@ -43,7 +43,7 @@ cargo test --all-features
 - Keep the body minimal. The subject alone is often enough; add body lines only for the
   non-obvious *why*. Do not restate the diff or enumerate every file changed.
 - Subject <= 72 characters. Wrap body lines at 72 columns and keep the body to a few lines; if it
-  needs more, the change is probably too big for one commit. The `committed` hook and CI enforce
+  needs more, the change is probably too big for one commit. The `convcommit` hook and CI enforce
   the line length.
 - Disclose AI with an `Assisted-by: Claude:claude-opus-4-8` trailer. Never `Co-Authored-By`, and
   never add a human's `Signed-off-by`.
