@@ -2,6 +2,7 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/rolandjitsu/weighted-mpsc/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/rolandjitsu/weighted-mpsc/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/codecov/c/github/rolandjitsu/weighted-mpsc/main?style=flat-square)](https://codecov.io/gh/rolandjitsu/weighted-mpsc)
+[![Barnacle](https://api.barnacleci.dev/badge/rolandjitsu/weighted-mpsc.svg?style=flat-square)](https://app.barnacleci.dev/rolandjitsu/weighted-mpsc)
 [![crates.io](https://img.shields.io/crates/v/weighted-mpsc?style=flat-square)](https://crates.io/crates/weighted-mpsc)
 [![docs.rs](https://img.shields.io/docsrs/weighted-mpsc?style=flat-square)](https://docs.rs/weighted-mpsc)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](./LICENSE)
